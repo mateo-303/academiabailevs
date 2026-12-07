@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" media="screen">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="body">
+    <nav class="navbar fixed-top justify-content-center  mi-navbar">
+        <div class="container-fluid">
+            <li class="nav fuentes enlace-blanco">
+                <h2 class="fuentes">Clave Latina</h2>
+            </li>
+            <ul class="nav mi-lista-nav fuentes mx-auto   ">
+                <div class="collapse navbar-collapse" id="navbarText"></div>
+                <li class="nav-item">
+                    <a class="nav-link active enlace-blanco" aria-current="page" href="index.html" >Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link enlace-blanco" href="nosotros.html">Sobre nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link enlace-blanco" href="productos.html" >Productos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link enlace-blanco" href="contacto.html">Contacto</a>
+                </li>
+                <li class="nav-item">
+                <button type="button" class="btn enlace-blanco" data-bs-toggle="modal" data-bs-target="#Modal" >
+            Iniciar Sesion
+            </button>
+            
+        </ul>
+    </nav><br><br>
+    <div class="modal fade" id="Modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Iniciar sesion</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form id="formlogin">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="usuario" class="form-label">Usuario</label>
+                            <input type="text" id="usuario" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">Correo Electronico</label>
+                            <input type="email" class="form-control" id="correo" placeholder="nombre@gmail.com" required>
+                        </div>
+                                <div class="mb-3">
+                            <label for="inputPassword5" class="form-label">Contraseña</label>
+                            <input type="password" id="inputPassword5" class="form-control" aria-describedby="passwordHelpBlock">
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary"   data-bs-dismiss="modal">Save changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="text-center mi-fondo2">
+        <h1>Nuestras Clases y Servicios</h1>
+    </div>
+    <div class="titulos caja">
+        <h1 class="fuentes">Lo mas destacado</h1>
+    <div class="contenedor-carrusel text-center">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item  active">
+                    <img src="image/michael-afonso-nZU76qWy-T8-unsplash.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Clases grupales llenas de energía</h5>
+                    <p>Grupos pequeños para que recibas atención personalizada.</p>
+                </div>
+                </div>
+                <div class="carousel-item">
+                <img src="image/joost-crop-eqYgjE0oC5k-unsplash.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Presentaciones y muestras anuales</h5>
+                    <p>Sube al escenario y comparte lo que has aprendido.</p>
+                </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image/samantha-weisburg-hFTcxZFsG6g-unsplash.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Salsa y bachata en pareja</h5>
+                    <p>Aprende pasos, giros y conexión con tu pareja de baile.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        </div>
+    </div>
+        <section class="seccion alterna">
+            <div class="container">
+                <h2 class="card-title">Géneros de baile</h2>
+                <p class="seccion-sub">Elige tu clase favorita</p>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card tarjeta-cl">
+                            <img src="image/preillumination-seth-ok4GGk3KUzU-unsplash.jpg" class="card-img-top" alt="Clase de salsa" >
+                            <div class="card-body">
+                                <h5 class="card-title">Salsa</h5>
+                                <p class="card-text">El corazón de nuestra academia: salsa caleña, on1 y on2, con técnica, musicalidad y mucho sabor.</p>
+                                <a href="contacto.html" class="btn btn-primary">Quiero esta clase</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card tarjeta-cl">
+                            <img src="image/bachata.jpg " class="card-img-top" alt="Clase de bachata">
+                            <div class="card-body">
+                                <h5 class="card-title">Bachata</h5>
+                                <p class="card-text">Sensual, dominicana y moderna. Trabaja el ritmo, el abrazo y la fluidez del movimiento.</p>
+                                <a href="contacto.html" class="btn btn-primary">Quiero esta clase</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card tarjeta-cl">
+                            <img src="image/danza urbana.jpg" class="card-img-top" alt="Clase de danza urbana">
+                            <div class="card-body">
+                                <h5 class="card-title">Danza urbana</h5>
+                                <p class="card-text">Hip hop, dancehall y reguetón coreográfico para soltarte y ganar confianza.</p>
+                                <a href="contacto.html" class="btn btn-primary">Quiero esta clase</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card tarjeta-cl">
+                            <img src="image/michael-afonso-nZU76qWy-T8-unsplash.jpg" class="card-img-top" alt="Clase de ballet" style="object-position: top;">
+                            <div class="card-body">
+                                <h5 class="card-title">Ballet</h5>
+                                <p class="card-text">Postura, elasticidad y disciplina. La base técnica ideal para cualquier bailarín.</p>
+                                <a href="contacto.html" class="btn btn-primary">Quiero esta clase</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card tarjeta-cl">
+                            <img src="image/contemporaneo.jpg" class="card-img-top" alt="Clase de danza contemporánea" style="object-position: top;">
+                            <div class="card-body">
+                                <h5 class="card-title">Contemporáneo</h5>
+                                <p class="card-text">Explora la expresión corporal, el suelo y la improvisación con música actual.</p>
+                                <a href="contacto.html" class="btn btn-primary">Quiero esta clase</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card tarjeta-cl">
+                            <img src="image/lucas-law-8adqeHcZENI-unsplash.jpg" class="card-img-top" alt="Clase privada de baile" style="object-position: top;">
+                            <div class="card-body">
+                                <h5 class="card-title">Clases privadas y eventos</h5>
+                                <p class="card-text">Coreografía para bodas y quinceañeros, o clases personalizadas a tu ritmo y horario.</p>
+                                <a href="contacto.html" class="btn btn-primary">Cotizar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section class="">
+            <div class="container">
+                <h2 class="titulo">Galería</h2>
+                <p class="seccion-sub">Momentos que nos hacen vibrar</p>
+                
+                <div class="row g-3 galeria">
+                    <div class="col-6 col-md-4">
+                        <img src="image/lucas-law-8adqeHcZENI-unsplash.jpg" alt="Galería: pareja bailando" class="img-thumbnail" >
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="image/contemporaneo.jpg" alt="Galería: clase grupal"class="img-thumbnail" >
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="image/istockphoto-1135143424-612x612.jpg" alt="Galería: presentación" class="img-thumbnail">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="image/samantha-weisburg-hFTcxZFsG6g-unsplash.jpg" alt="Galería: bailarín en escena" class="img-thumbnail">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="image/joost-crop-eqYgjE0oC5k-unsplash.jpg" alt="Galería: baile en pareja" class="img-thumbnail">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="image/vony-razom-1aaDSBbSAYY-unsplash.jpg" alt="Galería: ensayo" class="img-thumbnail">
+                    </div>
+                </div>
+            </div>
+        </section>
+            </div>
+        </section>
+        
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

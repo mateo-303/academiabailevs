@@ -1,0 +1,316 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url(../fonts/Poppins-Regular.ttf) format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+.mi-navbar {
+    background-color: #59246b;
+}
+
+.mi-lista-nav {
+    height: 60px;
+    padding: 7px;
+    padding-left: 5px;
+}
+.body {
+    padding-top: 40px;
+}
+.enlace-blanco {
+    color: #fefefe !important;
+}
+
+.enlace-blanco:hover {
+    color: #f8d7ee !important;
+}
+.tarjeta-cl img {
+    height: 300px;
+}
+h2 {
+    padding-top: 8px;
+}
+.fuentes {
+    font-family: 'Poppins', sans-serif;
+}
+.pie-cl {
+    text-align: center;
+    padding: 50px;
+    background-color: #21142a;
+    width: 1520px auto;
+    color: white;
+}
+.espacios2 {
+    margin-bottom: 0 auto;
+
+}
+
+header p, header h1 {
+    margin-bottom: 0;
+}
+
+.mi-carrusel {
+    width: 100%;
+    margin-top: 60px;
+}
+.mi-fondo {
+    background: linear-gradient(rgba(138, 98, 255, 0.284),transparent, rgb(19, 19, 19)),  url(../image/kazuo-ota-PO9gt5IipbY-unsplash.jpg);
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 250px;                 
+    display: flex;                 
+    align-items: center;           
+    justify-content: center;       
+    color: white;
+}
+
+.mi-fondo2 {
+    background: linear-gradient(rgba(138, 98, 255, 0.284),transparent, rgb(19, 19, 19)),  url(../image/vony-razom-1aaDSBbSAYY-unsplash.jpg);
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 250px;                 
+    display: flex;                 
+    align-items: center;           
+    justify-content: center;       
+    color: white;
+}
+
+
+.contactanos {
+    background: linear-gradient(rgba(138, 98, 255, 0.284),transparent, rgb(19, 19, 19)),  url(../image/kazuo-ota-PO9gt5IipbY-unsplash.jpg);
+}
+.pagina {
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 450px;                 
+    display: flex;                
+    align-items: center;         
+    justify-content: center;     
+    color: white;
+    height: auto;
+    padding: 80px 20px;
+}
+.hero-pagina {
+    position: relative;
+    text-align: center;
+    padding: 100px 200px 50px;
+    background-size: cover;
+    background-position: center;
+    color:white;
+    margin: 0px;
+}
+
+
+.hero-pagina h1{
+    font-size: 70px;
+}
+
+.hero-pagina p{
+    font-size: 20px;
+}
+
+.seccion {
+    border-radius: 40px;
+} 
+.contenedor-carrusel {
+    width: 92%;            
+    max-width: 1650px;     
+    margin: 20px auto;     
+    height: auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+.carousel-item img {
+    max-height: 500px;
+    image-orientation: cover;
+    image-rendering: top ;
+}
+
+
+.parrafos {
+    text-align: center;
+    font-size: 25px;
+}
+
+
+.titulos {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+
+
+.tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.tarjeta img {
+    width: 150px;
+    height: auto;
+}
+.caja h1 {
+    width: 100%;         
+    margin: 0 0 30px 0;
+    padding-bottom: 10px;
+    font-size: 50px;
+    border-bottom: rgb(129, 94, 94) solid;
+    padding: 0px;   
+}
+
+.form-control {
+    width: 400px;
+    background: #170f26;
+    border: 1px solid var(--cl-borde);
+    color: white;
+}
+.form-control:focus {
+    background-color:  #170f26;
+    color: white;
+    border-color:rgb(255, 132, 87);
+    box-shadow: 0px 0px 2px orangered;
+}
+.btn.btn-primary {
+    background-color: #170f26;
+    border-color: white;
+}
+
+.form-control2 {
+    width: 500px;
+}
+
+.caja-form {
+    box-sizing: border-box;
+    width: 100%;         
+    max-width: 1000px;    
+    margin: 0 0 0 0;
+    padding: 30px;
+    background-color: #24083a;
+    font-size: 22px;
+    box-shadow: -10px 0px 40px rgba(0, 0, 0, 0.181);
+    height: auto;        
+    color: white;
+}
+
+.header2 {
+    text-align: center;
+    background: linear-gradient(rgba(138, 98, 255, 0.284),transparent, rgb(19, 19, 19)), url(../image/kazuo-ota-PO9gt5IipbY-unsplash.jpg);
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    color: white;
+    height: 240px;
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+}
+
+.caja {
+    width: 100%;         
+    max-width: 1600px;    
+    margin: 0 0 0 0;
+    padding: 30px;
+    background-color: #331c43;
+    font-size: 22px;
+    box-shadow: -10px 0px 40px rgba(0, 0, 0, 0.181);
+    height: auto;        
+    color: white;
+}
+.mision-vision {
+    margin-top: 0px;
+    background-color: #21142a;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+.vision-cajas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.espacio {
+    margin-bottom: 50px;
+}
+
+.espacio2,.espacio3 {
+    margin-left: 40px;
+}
+.tarjeta-cl {
+    background-color: rgb(90, 62, 103);
+    color:white;
+    box-shadow: 6px 0px 10px rgba(112, 29, 112, 0.478) ;
+    text-align: left;
+}
+.tarjeta-cl:hover {
+    color:white;
+    border: 2px solid orangered;
+}
+
+.tarjeta-cu {
+    background-color: rgb(90, 62, 103);
+    color:white;
+    box-shadow: 6px 0px 10px rgba(112, 29, 112, 0.478) ;
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.tarjeta-cu:hover {
+    color:white;
+    border: 2px solid orangered;
+}
+
+.imagen.img-thumbnail {
+    border: 1px solid white !important;
+}
+.mision,
+.vision {
+    box-sizing: border-box;
+    width: 50%;
+    height: 240px;
+    border: 2px rgb(255, 247, 207) solid;
+    padding: 30px;
+    box-shadow: white 5px 0px 12px;
+    background-color: #43284d;
+}
+.mision h2 {
+    text-align: left;
+    padding-top: 12px;
+}
+.mision p {
+    text-align: left;
+}
+
+.texto {
+    text-align: left;
+    font-size: 19px;
+}
+.carrusel-botones {
+    width: 40px;
+    margin: 30px;
+}
+
+ul {
+    display: block;
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    padding-inline-start: 40px;
+    unicode-bidi: isolate;
+}
+.lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+list-group-item { 
+    background-color: none; }
+

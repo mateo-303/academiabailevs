@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" media="screen">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar fixed-top justify-content-center  mi-navbar">
+        <div class="container-fluid">
+            <li class="nav fuentes enlace-blanco">
+                <h2 class="fuentes">Clave Latina</h2>
+            </li>
+            <ul class="nav mi-lista-nav fuentes mx-auto   ">
+                <div class="collapse navbar-collapse" id="navbarText"></div>
+                <li class="nav-item">
+                    <a class="nav-link active enlace-blanco" aria-current="page" href="index.html" >Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link enlace-blanco" href="nosotros.html">Sobre nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link enlace-blanco" href="productos.html" >Productos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link enlace-blanco" href="contacto.html">Contacto</a>
+                </li>
+                <li class="nav-item">
+                <button type="button" class="btn enlace-blanco" data-bs-toggle="modal" data-bs-target="#Modal" >
+            Iniciar Sesion
+            </button>
+            
+        </ul>
+    </nav><br><br>
+    <div class="modal fade" id="Modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Iniciar sesion</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form id="formlogin">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="usuario" class="form-label">Usuario</label>
+                            <input type="text" id="usuario" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">Correo Electronico</label>
+                            <input type="email" class="form-control" id="correo" placeholder="nombre@gmail.com" required>
+                        </div>
+                                <div class="mb-3">
+                            <label for="inputPassword5" class="form-label">Contraseña</label>
+                            <input type="password" id="inputPassword5" class="form-control" aria-describedby="passwordHelpBlock">
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary"   data-bs-dismiss="modal">Save changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
