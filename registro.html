@@ -3,11 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>clave latina</title>
     <link rel="stylesheet" href="css/bootstrap.min.css" media="screen">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
+<body class="body">
+    <header class="contactanos hero-pagina">
+            <h1 >Registrate</h1>
+            <p>¿no tienes cuenta?, Registrate en Clave latina </p>
+    </header>
     <nav class="navbar fixed-top justify-content-center  mi-navbar">
         <div class="container-fluid">
             <li class="nav fuentes enlace-blanco">
@@ -33,19 +37,19 @@
             </button>
             
         </ul>
-    </nav><br><br>
+    </nav>
     <div class="modal fade" id="Modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
-                <div class="modal-header">
+                <div class="modal-header fondo6">
                     <h1 class="modal-title fs-5" id="exampleModalLabel">Iniciar sesion</h1>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <form id="formlogin">
-                    <div class="modal-body">
+                    <div class="modal-body caja">
                         <div class="mb-3">
                             <label for="usuario" class="form-label">Usuario</label>
-                            <input type="text" id="usuario" class="form-control">
+                            <input type="text" id="usuario" class="form-control" placeholder="Ingrese su usuario">
                         </div>
                         <div class="mb-3">
                             <label for="correo" class="form-label">Correo Electronico</label>
@@ -53,10 +57,11 @@
                         </div>
                                 <div class="mb-3">
                             <label for="inputPassword5" class="form-label">Contraseña</label>
-                            <input type="password" id="inputPassword5" class="form-control" aria-describedby="passwordHelpBlock">
+                            <input type="password" id="inputPassword5" class="form-control" placeholder="Ingrese su contraseña">
                         </div>
+                        <p>no tienes cuenta? </p><a href="registro.html" data-bs-toggle="tooltip" title="Tooltip" class="link">Registrate aqui</a>
                     </div>
-                    <div class="modal-footer">
+                    <div class="modal-footer fondo6">
                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
                         <button type="button" class="btn btn-primary"   data-bs-dismiss="modal">Save changes</button>
                     </div>
@@ -64,6 +69,46 @@
             </div>
         </div>
     </div>
+    <main>
+        <section class="caja">
+                    <div class="container ">
+                        <div class="row g-4">
+
+                            <div >
+                                <div class="caja-form seccion">
+                                    <h2 class="h4 mb text-center">Resgistrate</h2>
+
+                                    <form id="formcontacto" novalidate>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="nombre" class="form-label">Nombre</label>
+                                                <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo" required>
+                                                <div class="invalid-feedback">Por favor escribe tu nombre.</div>
+                                            </div>
+                                            <div class="col-md-2 mb-4">
+                                                <label for="nombre" class="form-label">Usuario</label>
+                                                <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo" required>
+                                                <div class="invalid-feedback">Por favor escribe su usuario.</div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="correo" class="form-label">Correo electrónico</label>
+                                                <input type="email" class="form-control" id="correo" placeholder="nombre@gmail.com" required>
+                                                <div class="invalid-feedback">Escribe un correo válido.</div>
+                                            </div>
+                                            <div class="col-md-1 mb-3">
+                                                <label for="telefono" class="form-label">Teléfono</label>
+                                                <input type="tel" class="form-control" id="telefono" placeholder="300 000 0000" pattern="" required>
+                                                <div class="invalid-feedback">Escribe un teléfono válido (solo números).</div>
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">Crear cuenta</button>
+                                    </form>
+                        </div>
+                    </div>
+        </section>
+    </main>
     <script src="js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

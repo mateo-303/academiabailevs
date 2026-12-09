@@ -104,8 +104,12 @@ header p, header h1 {
     color:white;
     margin: 0px;
 }
-
-
+.link {
+    text-decoration: none;
+}
+.caja3 {
+    height: 400px;
+}
 .hero-pagina h1{
     font-size: 70px;
 }
@@ -164,7 +168,10 @@ header p, header h1 {
     border-bottom: rgb(129, 94, 94) solid;
     padding: 0px;   
 }
-
+.fondo6 {
+    background-color: #331c43;
+    color: white;
+}
 .form-control {
     width: 400px;
     background: #170f26;
@@ -201,7 +208,7 @@ header p, header h1 {
 
 .header2 {
     text-align: center;
-    background: linear-gradient(rgba(138, 98, 255, 0.284),transparent, rgb(19, 19, 19)), url(../image/kazuo-ota-PO9gt5IipbY-unsplash.jpg);
+    background: linear-gradient(rgba(98, 255, 161, 0.284),transparent, rgb(19, 19, 19)), url(../image/kazuo-ota-PO9gt5IipbY-unsplash.jpg);
     background-size: cover;        
     background-position: center;   
     background-repeat: no-repeat;

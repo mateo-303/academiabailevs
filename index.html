@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Clave latina</title>
     <link rel="stylesheet" href="css/bootstrap.min.css" media="screen">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -30,22 +30,22 @@
                 <li class="nav-item">
                 <button type="button" class="btn enlace-blanco" data-bs-toggle="modal" data-bs-target="#Modal" >
             Iniciar Sesion
-            </button>    
-            </ul>
-        </div>
-    </nav><br><br>
+            </button>
+            
+        </ul>
+    </nav>
     <div class="modal fade" id="Modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
-                <div class="modal-header">
+                <div class="modal-header fondo6">
                     <h1 class="modal-title fs-5" id="exampleModalLabel">Iniciar sesion</h1>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <form id="formlogin">
-                    <div class="modal-body">
+                    <div class="modal-body caja">
                         <div class="mb-3">
                             <label for="usuario" class="form-label">Usuario</label>
-                            <input type="text" id="usuario" class="form-control">
+                            <input type="text" id="usuario" class="form-control" placeholder="Ingrese su usuario">
                         </div>
                         <div class="mb-3">
                             <label for="correo" class="form-label">Correo Electronico</label>
@@ -53,10 +53,11 @@
                         </div>
                                 <div class="mb-3">
                             <label for="inputPassword5" class="form-label">Contraseña</label>
-                            <input type="password" id="inputPassword5" class="form-control" aria-describedby="passwordHelpBlock">
+                            <input type="password" id="inputPassword5" class="form-control" placeholder="Ingrese su contraseña">
                         </div>
+                        <p>no tienes cuenta? </p><a href="registro.html" data-bs-toggle="tooltip" title="Tooltip" class="link">Registrate aqui</a>
                     </div>
-                    <div class="modal-footer">
+                    <div class="modal-footer fondo6">
                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
                         <button type="button" class="btn btn-primary"   data-bs-dismiss="modal">Save changes</button>
                     </div>
